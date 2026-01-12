@@ -1,0 +1,63 @@
+/* 1. Estilo general de la página */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9; /* Fondo gris suave */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+/* 2. Diseño de la Tabla (El corazón de la app) */
+.tabla-contenedor {
+    overflow-x: auto; /* Permite deslizar si la tabla es muy ancha en celular */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Sombra suave tipo tarjeta */
+    border-radius: 8px;
+}
+
+table {
+    background-color: white;
+    border-collapse: collapse; /* Elimina espacios entre celdas */
+    min-width: 300px;
+}
+
+/* 3. Encabezados y Celdas */
+th, td {
+    padding: 15px 10px;
+    text-align: center;
+    border: 1px solid #ddd; /* Las líneas grises de la cuadrícula */
+}
+
+/* Encabezado (Días) */
+th {
+    background-color: #e0e0e0;
+    color: #444;
+    font-weight: bold;
+}
+
+/* Primera columna (Nombres de hábitos) */
+td:first-child {
+    text-align: left;
+    background-color: #f9f9f9;
+    font-weight: 500;
+    min-width: 150px; /* Asegura que se lea bien el texto */
+}
+
+/* 4. Efectos visuales */
+tr:hover {
+    background-color: #f1f1f1; /* Resalta la fila cuando pasas el mouse */
+}
+
+/* 5. Checkboxes (Hacerlos grandes y bonitos) */
+input[type="checkbox"] {
+    transform: scale(1.5); /* Aumenta el tamaño un 50% */
+    cursor: pointer;
+    accent-color: #4CAF50; /* Color verde al marcarse (Modo éxito) */
+}
